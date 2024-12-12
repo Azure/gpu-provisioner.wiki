@@ -21,3 +21,9 @@ https://github.com/rambohe-ch/gpu-provisioner/blob/c33136c46447449449f98d00b0ca1
 - Combine these two workflows, resource removal sequence is: CloudProvider Instance --> Node --> NodeClaim
 
 ### 4. CloudProvider Instances Garbage Collect
+
+<img width="874" alt="image" src="https://github.com/user-attachments/assets/664d3b93-ff8b-421e-8183-a9ba3d7a0b5c" />
+
+- If NodeClaim is deleted during node launch, cloudprovider instance and node will be leaked.
+- Instance Garbage Collect Controller will iterate all cloud provider instances in every 2min, and cleanup all leaked instances and nodes.
+- code link: https://github.com/Azure/gpu-provisioner/blob/main/pkg/controllers/instance/garbagecollection/controller.go
