@@ -31,3 +31,7 @@ https://github.com/rambohe-ch/gpu-provisioner/blob/c33136c46447449449f98d00b0ca1
 
 ### 5. Node NotReady
 
+<img width="586" alt="image" src="https://github.com/user-attachments/assets/b3a9f613-9632-436f-b80a-f0ca0116958a" />
+
+- set ready condition false: https://github.com/Azure/gpu-provisioner/blob/6899cbac6138e4c9480bad7ea880104e5d584525/vendor/sigs.k8s.io/karpenter/pkg/controllers/nodeclaim/lifecycle/nodeready.go#L58
+- garbage collect NodeClaim when not ready exceeds 10min: https://github.com/Azure/gpu-provisioner/blob/6899cbac6138e4c9480bad7ea880104e5d584525/vendor/sigs.k8s.io/karpenter/pkg/controllers/nodeclaim/garbagecollection/controller.go#L102
