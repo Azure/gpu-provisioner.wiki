@@ -1,5 +1,7 @@
 ### 1. Launch NodeClaim
 
+- execute the command to create a NodeClaim: `kubectl apply -f examples/v1-nodeclaim-gpu.yaml`
+
 <img width="810" alt="image" src="https://github.com/user-attachments/assets/af7f03b4-a390-4ecb-90d6-5ec465a64534" />
 
 - NodeClaim Lifecycle controller: https://github.com/Azure/gpu-provisioner/blob/main/vendor/sigs.k8s.io/karpenter/pkg/controllers/nodeclaim/lifecycle/controller.go
