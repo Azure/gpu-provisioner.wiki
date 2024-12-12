@@ -1,4 +1,4 @@
-### Launch NodeClaim
+### 1. Launch NodeClaim
 
 <img width="810" alt="image" src="https://github.com/user-attachments/assets/af7f03b4-a390-4ecb-90d6-5ec465a64534" />
 
@@ -8,6 +8,13 @@
 https://github.com/rambohe-ch/gpu-provisioner/blob/c33136c46447449449f98d00b0ca15e73dacea28/pkg/providers/instance/instance.go#L105
 
 ### Remove NodeClaim
+
+<img width="878" alt="image" src="https://github.com/user-attachments/assets/aefe01f1-fdb9-4f82-9840-8c67a99c1443" />
+
+- If there is no related node for the NodeClaim, the NodeClaim finalizer will be removed directly instead of blocking util node is ready.
+
+### Remove Node
+
 
 
 ### Garbage Collect CloudProvider Instances
