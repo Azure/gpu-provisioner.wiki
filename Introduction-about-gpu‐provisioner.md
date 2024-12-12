@@ -14,8 +14,9 @@ The following features are used in gpu-provisoner:
     - [nodeclaim termination controller](https://github.com/Azure/gpu-provisioner/blob/main/vendor/sigs.k8s.io/karpenter/pkg/controllers/nodeclaim/termination/controller.go): terminate cloudprovider resource by deleting nodeclaim
 3. garbage collection
     - [nodeclaim garbage collection controller](https://github.com/Azure/gpu-provisioner/blob/main/vendor/sigs.k8s.io/karpenter/pkg/controllers/nodeclaim/garbagecollection/controller.go): garbage collect NodeClaim resource when cloudprovider instance has been removed.
+4. [nodeclaim conversion webhook](https://github.com/Azure/gpu-provisioner/blob/main/vendor/sigs.k8s.io/karpenter/pkg/webhooks/webhooks.go): support conversion betwwen v1beta1.NodeClaim and v1.NodeClaim
 
-you can run the command `go mod vendor` to check the modifications of Karpenter in gpu-provisioner.
+you can run the command `go mod vendor` to check all modifications of Karpenter in gpu-provisioner.
 
 ### The future of gpu-provisioner
 1. Adopt with some AgentpPool New APIs
