@@ -14,10 +14,10 @@ https://github.com/rambohe-ch/gpu-provisioner/blob/c33136c46447449449f98d00b0ca1
 - If there is no related node for the NodeClaim, the NodeClaim finalizer will be removed directly instead of blocking util node is ready.
 - If NodeClaim is deleted during node launch, cloudprovider instance and node will be leaked. we add a new controller named `instance garbage collection controller` to cleanup leaked resource.
 
-### Remove Node
+### 3. Remove Node
 
 <img width="879" alt="image" src="https://github.com/user-attachments/assets/df91de8d-53a3-44ed-80cc-b25ab287a694" />
 
 - Combine these two workflows, resource removal sequence is: CloudProvider Instance --> Node --> NodeClaim
 
-### Garbage Collect CloudProvider Instances
+### 4. CloudProvider Instances Garbage Collect
