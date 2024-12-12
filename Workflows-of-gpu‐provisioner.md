@@ -1,5 +1,11 @@
 ### Launch NodeClaim
 
+<img width="810" alt="image" src="https://github.com/user-attachments/assets/af7f03b4-a390-4ecb-90d6-5ec465a64534" />
+
+- NodeClaim Lifecycle controller: https://github.com/Azure/gpu-provisioner/blob/main/vendor/sigs.k8s.io/karpenter/pkg/controllers/nodeclaim/lifecycle/controller.go
+
+- If gpu-provisioner component restarted during node launch, the process will be resumed after gpu-provisioner started.
+https://github.com/rambohe-ch/gpu-provisioner/blob/c33136c46447449449f98d00b0ca15e73dacea28/pkg/providers/instance/instance.go#L105
 
 ### Remove NodeClaim
 
