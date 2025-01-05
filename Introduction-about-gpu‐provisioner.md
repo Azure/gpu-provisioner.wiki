@@ -5,7 +5,7 @@
 
 ### Karpenter Modification In gpu-provisioner
 
-gpu-provisioner component is used for provisioning VM by using Azure AgentPool resource in terms of NodeClaim resource. so only features related NodeClaim of Karpenter are enabled. and other features such as related to NodeClass and NodePool are disabled.
+gpu-provisioner component is used for provisioning VM by using Azure NodePool resource in terms of NodeClaim resource. so only features related NodeClaim of Karpenter are enabled. and other features such as related to NodeClass and NodePool are disabled.
 
 The following features are used in gpu-provisoner:
 1. [nodeclaim lifecycle controller](https://github.com/Azure/gpu-provisioner/blob/main/vendor/sigs.k8s.io/karpenter/pkg/controllers/nodeclaim/lifecycle/controller.go): create/register/init node.
@@ -19,5 +19,5 @@ The following features are used in gpu-provisoner:
 you can run the command `go mod vendor` to check all modifications of Karpenter in gpu-provisioner.
 
 ### The future of gpu-provisioner
-1. Adopt with some AgentpPool New APIs
+1. Adopt with some NodePool New APIs
 2. Support drift resource
